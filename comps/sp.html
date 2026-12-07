@@ -385,7 +385,7 @@
   .s11 .more i::after { content: ""; position: absolute; left: 5px; top: 7px; width: 7px; height: 7px; border-top: 2px solid #fff; border-right: 2px solid #fff; transform: rotate(45deg); }
 
   /* ===== 12 SpCases ===== */
-  .s12 { position: relative; width: 390px; height: 1350px; overflow: hidden; color: #fff; font-family: var(--font-sans, "Noto Sans JP", sans-serif);
+  .s12 { position: relative; width: 390px; height: 2226px; overflow: hidden; color: #fff; font-family: var(--font-sans, "Noto Sans JP", sans-serif);
          background: linear-gradient(180deg, #1f79b2 0, #2685bf 600px, #2a8bc5 100%); }
 
   /* 右上の写真：青く沈めて、まわりを背景に溶かす */
@@ -401,10 +401,10 @@
   .s12 .head h2 { margin-top: 4px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 36px; font-weight: 500; letter-spacing: .12em; line-height: 1.25; white-space: nowrap; }
   .s12 .head h2 em { font-style: normal; font-size: 54px; letter-spacing: .08em; }
 
-  /* カルーセル：1枚ずつ。右に次のカードをのぞかせる */
-  .s12 .track { position: absolute; left: 0; right: 0; top: 250px; height: 860px; overflow: hidden; }
+  /* 症例は2つなので、縦に2枚並べる（横送りなし） */
+  .s12 .track { position: absolute; left: 0; right: 0; top: 250px; height: 1736px; overflow: hidden; }
   .s12 .card { position: absolute; top: 0; width: 318px; height: 860px; background: #fff; padding: 18px 18px 0; color: var(--ink-900, #0b2f45); }
-  .s12 .c1 { left: 36px; } .c2 { left: 366px; }
+  .s12 .c1 { left: 36px; } .c2 { left: 36px; top: 876px; }
   .s12 .tag { display: inline-block; color: var(--ocean-700, #046aa8); font-size: 14px; font-weight: 500; letter-spacing: .08em; }
   .s12 .card h3 { margin-top: 6px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 19px; font-weight: 600; letter-spacing: .02em; line-height: 1.45; color: var(--ocean-700, #046aa8); }
   /* Before/After スライダー */
@@ -439,8 +439,8 @@
   /* スクロールバー・自由診療の表記（カードのすぐ下）・症例集を見る */
   .s12 .bar { position: absolute; left: 36px; right: 36px; top: 1130px; height: 3px; background: rgba(255,255,255,.2); }
   .s12 .bar b { position: absolute; left: 0; top: 0; width: 33.3%; height: 3px; background: var(--aqua-400, #14b0c6); }
-  .s12 .free { position: absolute; left: 24px; right: 24px; top: 1148px; font-size: 14px; line-height: 1.75; color: rgba(255,255,255,.92); padding-left: 1em; text-indent: -1em; }
-  .s12 .main { position: absolute; left: 50%; transform: translateX(-50%); top: 1242px; width: 300px; height: 62px; display: flex; align-items: center; justify-content: center; padding-left: .12em;
+  .s12 .free { position: absolute; left: 24px; right: 24px; top: 2024px; font-size: 14px; line-height: 1.75; color: rgba(255,255,255,.92); padding-left: 1em; text-indent: -1em; }
+  .s12 .main { position: absolute; left: 50%; transform: translateX(-50%); top: 2118px; width: 300px; height: 62px; display: flex; align-items: center; justify-content: center; padding-left: .12em;
           background: #fff; color: var(--ocean-700, #046aa8); text-decoration: none; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 21px; font-weight: 500; letter-spacing: .12em; }
   .s12 .main i { position: absolute; right: 22px; top: 50%; margin-top: -7px; }
 
@@ -919,9 +919,6 @@
     </div>
   </div>
 
-  <button class="nav prev" type="button" aria-label="前の症例"><i></i></button>
-  <button class="nav next" type="button" aria-label="次の症例"><i></i></button>
-  <div class="bar"><b></b></div>
   <p class="free">※掲載している症例は、すべて自由診療（公的医療保険の対象外）です。治療の結果には個人差があります。</p>
   <a class="main" href="#">症例集を見る<i></i></a>
 </section>

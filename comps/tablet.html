@@ -403,7 +403,7 @@
   .t11 .more i::after { content: ""; position: absolute; left: 6px; top: 8px; width: 7px; height: 7px; border-top: 2px solid #fff; border-right: 2px solid #fff; transform: rotate(45deg); }
 
   /* ===== 12 TbCases ===== */
-  .t12 { position: relative; width: 768px; height: 1356px; overflow: hidden; color: #fff; font-family: var(--font-sans, "Noto Sans JP", sans-serif);
+  .t12 { position: relative; width: 768px; height: 1460px; overflow: hidden; color: #fff; font-family: var(--font-sans, "Noto Sans JP", sans-serif);
          background: linear-gradient(180deg, #1f79b2 0, #2685bf 640px, #2a8bc5 100%); }
 
   /* 右上の写真：青く沈めて、まわりを背景に溶かす */
@@ -419,14 +419,14 @@
   .t12 .head h2 { margin-top: 6px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 48px; font-weight: 500; letter-spacing: .14em; line-height: 1.25; white-space: nowrap; }
   .t12 .head h2 em { font-style: normal; font-size: 70px; letter-spacing: .1em; }
 
-  /* カルーセル：1枚を中央に大きく、左右に前後のカードを少しのぞかせる */
-  .t12 .track { position: absolute; left: 0; right: 0; top: 330px; height: 796px; overflow: hidden; }
-  .t12 .card { position: absolute; top: 0; width: 495px; height: 796px; background: #fff; padding: 20px 18px 0; color: var(--ink-900, #0b2f45); }
-  .t12 .c0 { left: -378px; } .c1 { left: 137px; } .c2 { left: 652px; }
+  /* 症例は2つなので、2枚を横に並べて一画面に見せる（横送りなし） */
+  .t12 .track { position: absolute; left: 0; right: 0; top: 330px; height: 900px; overflow: hidden; }
+  .t12 .card { position: absolute; top: 0; width: 336px; height: 900px; background: #fff; padding: 20px 18px 0; color: var(--ink-900, #0b2f45); }
+  .t12 .c1 { left: 40px; } .c2 { left: 392px; }
   .t12 .tag { display: inline-block; color: var(--ocean-700, #046aa8); font-size: 15px; font-weight: 500; letter-spacing: .08em; }
   .t12 .card h3 { margin-top: 6px; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 19px; font-weight: 600; letter-spacing: .02em; line-height: 1.5; color: var(--ocean-700, #046aa8); }
   /* Before/After スライダー */
-  .t12 .ba { position: relative; margin-top: 12px; height: 240px; overflow: hidden; cursor: ew-resize; user-select: none; touch-action: none; --x: 50%; }
+  .t12 .ba { position: relative; margin-top: 12px; height: 190px; overflow: hidden; cursor: ew-resize; user-select: none; touch-action: none; --x: 50%; }
   .t12 .ba .pane { position: absolute; inset: 0; border: 1px dashed #9cc3d8; }
   .t12 .ba .after { background: #f4f9fb; }
   .t12 .ba .before { background: #e1edf3; clip-path: inset(0 calc(100% - var(--x)) 0 0); }
@@ -457,8 +457,8 @@
   /* スクロールバー・自由診療の表記・症例集を見る */
   .t12 .bar { position: absolute; left: 44px; right: 44px; top: 1148px; height: 3px; background: rgba(255,255,255,.2); }
   .t12 .bar b { position: absolute; left: 0; top: 0; width: 33.3%; height: 3px; background: var(--aqua-400, #14b0c6); }
-  .t12 .free { position: absolute; left: 24px; right: 24px; top: 1168px; text-align: center; font-size: 15px; line-height: 1.75; color: rgba(255,255,255,.92); }
-  .t12 .main { position: absolute; left: 50%; transform: translateX(-50%); top: 1242px; width: 340px; height: 68px; display: flex; align-items: center; justify-content: center; padding-left: .12em;
+  .t12 .free { position: absolute; left: 24px; right: 24px; top: 1272px; text-align: center; font-size: 15px; line-height: 1.75; color: rgba(255,255,255,.92); }
+  .t12 .main { position: absolute; left: 50%; transform: translateX(-50%); top: 1346px; width: 340px; height: 68px; display: flex; align-items: center; justify-content: center; padding-left: .12em;
           background: #fff; color: var(--ocean-700, #046aa8); text-decoration: none; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 23px; font-weight: 500; letter-spacing: .12em; }
   .t12 .main i { position: absolute; right: 24px; top: 50%; margin-top: -7px; }
 
@@ -944,25 +944,6 @@
   </div>
 
   <div class="track">
-    <div class="card c0">
-      <span class="tag">骨造成</span>
-      <h3>骨が少ないと言われた方の症例</h3>
-      <div class="ba" data-ba>
-        <div class="pane after"><span class="t">治療後の写真<br>（医院から支給）</span></div>
-        <div class="pane before"><span class="t">治療前の写真<br>（医院から支給）</span></div>
-        <span class="lb lb-b">Before</span><span class="lb lb-a">After</span>
-        <div class="handle"><i></i></div>
-      </div>
-      <table>
-        <tr><th>相談内容</th><td>他院で骨が少ないと言われた</td></tr>
-        <tr><th>治療内容</th><td>骨造成＋インプラント治療 ○本</td></tr>
-        <tr><th>素材</th><td>インプラント体：チタン<br>骨補填材：○○</td></tr>
-        <tr><th>期間</th><td>○ヶ月（通院○回）</td></tr>
-        <tr><th>費用</th><td>○,○○○,○○○円（税込）<br>骨造成・インプラント○本分</td></tr>
-        <tr><th>リスク</th><td>手術後に腫れや痛みが出ることがあります。骨の状態によっては治療期間が長くなる場合があります。</td></tr>
-      </table>
-      <a class="detail" href="#">この症例を詳しく見る<i></i></a>
-    </div>
     <div class="card c1">
       <span class="tag">1本の欠損</span>
       <h3>乳歯が残っていた方の症例</h3>
@@ -1004,9 +985,6 @@
     </div>
   </div>
 
-  <button class="nav prev" type="button" aria-label="前の症例"><i></i></button>
-  <button class="nav next" type="button" aria-label="次の症例"><i></i></button>
-  <div class="bar"><b></b></div>
   <p class="free">※掲載している症例は、すべて自由診療（公的医療保険の対象外）です。<br>治療の結果には個人差があります。</p>
   <a class="main" href="#">症例集を見る<i></i></a>
 </section>
