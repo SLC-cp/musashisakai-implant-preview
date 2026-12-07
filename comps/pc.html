@@ -74,6 +74,14 @@
   .fv .tab-o { background: var(--ocean-700, #046aa8); height: 210px; }
   .fv .tab-a { background: var(--accent-600, #c24e1a); height: 210px; }
 
+  /* ===== ファーストビュー直下の保証の帯（Guarantee） ===== */
+  .gt { position: relative; width: 1440px; height: 150px; overflow: hidden; background: #fff; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); }
+  .gt .box { position: absolute; left: 100px; right: 100px; top: 22px; height: 76px; display: flex; align-items: center; gap: 24px; padding: 0 32px; background: var(--mist-50, #edf5f8); border-left: 4px solid var(--ocean-700, #046aa8); }
+  .gt .lbl { display: flex; align-items: center; gap: 10px; flex: none; font-size: 17px; font-weight: 700; letter-spacing: .1em; color: var(--ocean-700, #046aa8); padding-right: 24px; border-right: 1px solid var(--hairline, #cfe0e6); line-height: 40px; }
+  .gt .main { flex: none; font-family: var(--font-serif, serif); font-size: 21px; font-weight: 500; letter-spacing: .06em; white-space: nowrap; }
+  .gt .main b { font-weight: 600; color: var(--ocean-700, #046aa8); }
+  .gt .cond { font-size: 16px; letter-spacing: .04em; line-height: 1.6; color: var(--ink-600, #4a6375); white-space: nowrap; }
+
   /* ===== お悩みブロック（Worries4） ===== */
   .wr { position: relative; width: 1440px; height: 1250px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif);
          background: linear-gradient(180deg, var(--mist-50, #edf5f8) 0%, #f6fafb 100%); }
@@ -625,7 +633,7 @@
 
   <div class="card c1">
     <p class="ttl">インプラント／歯を失った方</p><br>
-    <p class="sub"><b>0,000</b>本以上の実績</p>
+    <p class="sub"><b>1,000</b>本以上の実績</p>
     <p class="rec">次の方にお勧め</p>
     <ul class="chk">
       <li><a href="#">インプラント専門医に診てほしい方</a></li>
@@ -648,6 +656,14 @@
   <div class="tabs">
     <div class="tab tab-o">24時間WEB予約</div>
     <div class="tab tab-a">無料相談予約</div>
+  </div>
+</section>
+
+<section class="gt">
+  <div class="box">
+    <p class="lbl">保証について</p>
+    <p class="main">インプラントの保証期間は<b>5年</b>です</p>
+    <p class="cond">上部構造（かぶせ物）の装着時から開始。定期的なメンテナンスの受診が条件です</p>
   </div>
 </section>
 
