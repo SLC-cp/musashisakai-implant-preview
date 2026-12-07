@@ -155,8 +155,8 @@
               font-family: var(--font-serif, serif); font-size: 22px; letter-spacing: .16em; padding-left: .16em; }
   .s5 .pay .main { font-family: var(--font-serif, serif); font-size: 18px; letter-spacing: .06em; line-height: 1.7; }
   .s5 .pay .sub { margin-top: 8px; font-size: 14px; line-height: 1.7; color: var(--ink-600, #4a6375); }
-  .s5 .pay .brands { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 18px; }
-  .s5 .pay .brands li { height: 46px; display: grid; place-items: center; border: 1px dashed #a9bcc7; background: #fafcfd; font-size: 13px; letter-spacing: .02em; color: #6b7c87; line-height: 1.2; }
+  .s5 .pay .brands { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 18px; margin-top: 18px; }
+  .s5 .pay .brands li { display: block; line-height: 0; } .pay .brands img { display: block; width: auto; mix-blend-mode: multiply; } .pay .brands li.pp { width: 74px; height: 42px; display: grid; place-items: center; line-height: 1; border: 1px dashed #a9bcc7; background: #fafcfd; font-size: 13px; color: #6b7c87; }
   .s5 .pay .loan { margin-top: 18px; font-family: var(--font-serif, serif); font-size: 16px; letter-spacing: .04em; line-height: 1.7; }
   .s5 .pay .loan b { font-family: var(--font-numeral, serif); font-size: 24px; font-weight: 600; color: var(--ocean-700, #046aa8); margin: 0 2px; }
   .s5 .pay .more { margin-top: 22px; text-align: left; }
@@ -663,7 +663,7 @@
   <div class="pay">
     <p class="ttl">お支払いに関して</p>
     <p class="main">現金、クレジットカード、<br>PayPayに対応。</p>
-    <ul class="brands"><li>VISA</li><li>Mastercard</li><li>JCB</li><li>American<br>Express</li><li>PayPay</li></ul>
+    <ul class="brands"><li><img src="img/brand-visa.png" alt="VISA" style="height:34px"></li><li><img src="img/brand-mastercard.png" alt="Mastercard" style="height:43px"></li><li><img src="img/brand-jcb.png" alt="JCB" style="height:42px"></li><li><img src="img/brand-amex.png" alt="American Express" style="height:43px"></li><li class="pp">PayPay</li></ul>
     <div class="more">
       <div><h4>追加でかかる費用</h4><p>骨の量が足りない場合の骨造成や、抜歯が必要な場合は別途費用がかかります。必要かどうかと金額は、CT検査のあと治療前にご説明します。</p></div>
       <div><h4>治療期間と通院回数の目安</h4><p>約2〜4か月・通院 約5回。骨の状態や治療内容により異なります。</p></div>
