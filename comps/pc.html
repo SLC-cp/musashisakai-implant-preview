@@ -153,7 +153,7 @@
   .pl .lead { position: absolute; right: 448px; top: 214px; writing-mode: vertical-rl; font-family: var(--font-serif, "Noto Serif JP", serif); font-size: 21px; line-height: 2.1; letter-spacing: .14em; color: #2f4757; }
 
   /* ===== 費用ブロック（Cost） ===== */
-  .cs { position: relative; width: 1440px; height: 1640px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); background: #fff; }
+  .cs { position: relative; width: 1440px; height: 1550px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); background: #fff; }
 
   /* 背景：院内写真を淡く透かせる */
   .cs .bg { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url(img/ct.png) 30% 40% / cover no-repeat; }
@@ -195,15 +195,15 @@
   .cs .pay .more p { margin-top: 12px; font-size: 21px; line-height: 1.8; color: var(--ink-600, #4a6375); }
 
   /* 相談・注記 */
-  .cs .cv { position: absolute; left: 0; right: 0; top: 1375px; display: flex; justify-content: center; align-items: center; gap: 40px; }
+  .cs .cv { position: absolute; left: 0; right: 0; top: 1285px; display: flex; justify-content: center; align-items: center; gap: 40px; }
   .cs .cv p { font-family: var(--font-serif, serif); font-size: 24px; letter-spacing: .12em; color: #fff; }
   .cs .cv p b { font-size: 38px; font-weight: 600; color: #ffd9c4; margin: 0 4px; }
   .cs .cta { width: 600px; height: 108px; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #fff; text-decoration: none;
          background: var(--accent-600, #c24e1a); box-shadow: 0 12px 28px rgba(0,0,0,.28); font-family: var(--font-serif, serif); font-size: 38px; font-weight: 700; letter-spacing: .1em; text-shadow: 0 2px 6px rgba(80,20,0,.35); }
-  .cs .legal { position: absolute; left: 100px; right: 100px; top: 1525px; font-size: 13px; line-height: 1.8; color: rgba(255,255,255,.82); }
+  .cs .legal { position: absolute; left: 100px; right: 100px; top: 1435px; font-size: 13px; line-height: 1.8; color: rgba(255,255,255,.82); }
 
   /* ===== お悩みブロックと費用ブロックのつなぎ目をぼかす ===== */
-  .cs { height: 1640px; background: linear-gradient(180deg, #f6fafb 0px, #fff 110px); }
+  .cs { height: 1550px; background: linear-gradient(180deg, #f6fafb 0px, #fff 110px); }
   .cs > * { margin-top: 0px; }
   /* ===== 費用より下のブロック（Compare） ===== */
   .a1 { position: relative; width: 1440px; height: 1584px; overflow: hidden; color: var(--ink-900, #0b2f45); font-family: var(--font-sans, "Noto Sans JP", sans-serif); background: var(--mist-50, #edf5f8); }
@@ -744,10 +744,8 @@
 
   <div class="pay">
     <p class="ttl">お支払いに関して</p>
-    <p class="main">現金、クレジットカード、PayPay、デンタルローン（分割）に対応。</p>
-    <p class="sub">分割の回数・手数料は、ご相談時に総額とあわせてご案内します</p>
+    <p class="main">現金、クレジットカード、PayPayに対応。</p>
     <ul class="brands"><li>VISA</li><li>Mastercard</li><li>JCB</li><li>American Express</li><li>PayPay</li></ul>
-    <p class="loan">デンタルローンは最大<b>◯</b>回までの分割にも対応しています。</p>
     <div class="more">
       <div><h4>追加でかかる費用</h4><p>骨の量が足りない場合の骨造成や、抜歯が必要な場合は別途費用がかかります。必要かどうかと金額は、CT検査のあと治療前にご説明します。</p></div>
       <div><h4>治療期間と通院回数の目安</h4><p>約2〜4か月・通院 約5回。骨の状態や治療内容により異なります。</p></div>
